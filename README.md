@@ -1,6 +1,6 @@
 # Görsel Kırpma & Boyutlandırma Stüdyosu (Standalone Edition)
 
-CropDen API ile 14 sosyal medya platformu ve biyometrik/vesikalık ölçülerde safe-zone rehberli görsel kırpma.
+14 sosyal medya platformu ve biyometrik/vesikalık fotoğraf ölçülerinde safe-zone rehberli görsel kırpma ve dönüştürme.
 
 - **Canlı Demo (GitHub Pages):** https://melihkarasu.github.io/gorsel-boyutlandirici/
 - **Ana Proje (Monorepo):** [melihkarasu/VibeCodedApps](https://github.com/melihkarasu/VibeCodedApps)
