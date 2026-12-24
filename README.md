@@ -13,3 +13,7 @@
 ```bash
 npx serve .
 ```
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak paylaşılmıştır.

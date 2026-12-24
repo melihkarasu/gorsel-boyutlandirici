@@ -121,9 +121,9 @@ if (typeof window.saveAppUserData !== 'function') window.saveAppUserData = async
   function populatePlatformSelect() {
     const platSel = document.getElementById('select-platform');
     if (!platSel) return;
-    platSel.innerHTML = catalogGroups
+    window.vibeSetHTML(platSel, catalogGroups
       .map((g, idx) => '<option value="' + idx + '">' + escapeHtml(g.platform) + ' — ' + escapeHtml(g.name.en) + '</option>')
-      .join('');
+      .join(''));
     onPlatformChange();
   }
 
@@ -132,9 +132,9 @@ if (typeof window.saveAppUserData !== 'function') window.saveAppUserData = async
     const group = catalogGroups[platIdx] || catalogGroups[0];
     const sizeSel = document.getElementById('select-size-preset');
     if (!sizeSel || !group) return;
-    sizeSel.innerHTML = group.sizes
+    window.vibeSetHTML(sizeSel, group.sizes
       .map((s, idx) => '<option value="' + idx + '">' + escapeHtml(s.name.en) + '</option>')
-      .join('');
+      .join(''));
     onPresetSelect();
   }
 
@@ -347,17 +347,17 @@ if (typeof window.saveAppUserData !== 'function') window.saveAppUserData = async
     const box = document.getElementById('saved-presets-list');
     if (!box) return;
     if (!savedPresets.length) {
-      box.innerHTML = '<div class="text-xs text-mistral-stone py-2 text-center">Henüz kayıtlı ölçü yok.</div>';
+      window.vibeSetHTML(box, '<div class="text-xs text-mistral-stone py-2 text-center">Henüz kayıtlı ölçü yok.</div>');
       return;
     }
-    box.innerHTML = savedPresets
+    window.vibeSetHTML(box, savedPresets
       .map(
         (p) => '<div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-mistral-cream-light border border-mistral-hairline text-xs">' +
           '<button type="button" data-vibe-onclick="applySavedPreset|n:' + Number(p.width) + '|n:' + Number(p.height) + '|s:' + btoa(unescape(encodeURIComponent(String(escapeHtml(p.label))))) + '" class="text-left font-semibold text-mistral-ink hover:text-mistral-orange truncate flex-1 cursor-pointer">' +
           escapeHtml(p.label) + '</button>' +
           '<span class="font-mono text-[11px] text-mistral-stone">' + Number(p.width) + '×' + Number(p.height) + '</span></div>'
       )
-      .join('');
+      .join(''));
   }
 
   window.onPlatformChange = onPlatformChange;
