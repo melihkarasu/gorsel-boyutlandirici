@@ -4,6 +4,7 @@
 
 - **Canlı Demo (GitHub Pages):** https://melihkarasu.github.io/gorsel-boyutlandirici/
 - **Ana Proje (Monorepo):** [melihkarasu/VibeCodedApps](https://github.com/melihkarasu/VibeCodedApps)
+- **API Source:** Cropden Social Media Image Sizes JSON (cropden.com) + HTML5 Canvas (tamamen tarayıcıda)
 
 ## Mimari & Gizlilik Özellikleri
 - **Sıfır Backend (Zero-Backend):** Tamamen tarayıcı üzerinde çalışır; kullanıcı verileri VibeRuntime üzerinden yalnızca localStorage içinde saklanır.
